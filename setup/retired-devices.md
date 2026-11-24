@@ -8,6 +8,7 @@ The table below includes the device name, device type, year of retirement, any n
 | ------------------------------------------- | ------------ | ------------------------------------------- | ------------------------------------------------------------- |
 | Apple iPad Pro M4 11"                       | 2026         |                                             |                                                               |
 | Steam Deck OLED 512GB                       | 2026         |                                             | Didn't use it as much as I thought I would.                   |
+| XTEINK X4                                   | 2026         |                                             | The Kobo Clara BW I own is enough.                            |
 | SteelSeries Aerox 5 Wireless                | 2026         | Pulsar X3 Crazy Light                       | SteelSeries support on Linux was virtually nonexistent.       |
 | Apple Watch Series 7                        | 2025         | Seiko SSK023                                | Stopped caring about smartwatch features                      |
 | Sony MDR-XB950N1                            | 2025         | SONOS Ace                                   | Wanted headphones that fit better and sounded better.         |

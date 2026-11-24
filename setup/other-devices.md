@@ -9,6 +9,6 @@ Everything else that makes up my day-to-day setup, from peripherals and audio ge
 | Audio          | Logitech Z407<br>SteelSeries Arctis 9<br>SONOS Ace<br>Apple AirPods Pro 2            |
 | Laptop         | Apple MacBook Air M2 13"                                                             |
 | Phone          | Apple iPhone 15 Pro                                                                  |
-| E-readers      | Kobo Clara BW<br>XTEINK X4                                                           |
+| E-reader       | Kobo Clara BW                                                                        |
 | ePaper Display | TRMNL                                                                                |
 | Watches        | Seiko SSK023<br>Casio F-91W                                                          |
